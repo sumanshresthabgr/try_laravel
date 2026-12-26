@@ -10,10 +10,9 @@
     <h1>Register</h1>
     <form action="/register" method="POST">
         @csrf 
-        <input type="text" placeholder="
-        name">
-        <input type="email" placeholder="email">
-        <input type="password" placeholder="password">
+        <input name="name" type="text" placeholder="Name">
+        <input name="email" type="email" placeholder="Email">
+        <input name="password" type="password" placeholder="Password">
         <button>Register
         </button>
     </form>
