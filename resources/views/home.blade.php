@@ -6,7 +6,18 @@
     </title>
 </head>
 <body>
-
+<div style="border: 2px solid black;"> 
+    <h1>Register</h1>
+    <form action="/register" method="POST">
+        @csrf 
+        <input type="text" placeholder="
+        name">
+        <input type="email" placeholder="email">
+        <input type="password" placeholder="password">
+        <button>Register
+        </button>
+    </form>
+</div>
 
     
 </body>
